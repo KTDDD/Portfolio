@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Kimos Studio</title>
+    <meta
+      name="description"
+      content="Get in touch with Kimos Studio to start your next website project."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <nav class="nav">
+        <a class="brand" href="index.html">Kimos Studio</a>
+        <div class="nav-links">
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html" class="active">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h1>Let’s build something memorable together</h1>
+          <p>Tell us about your idea and we will help you shape the right next step.</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="" />
+          <input type="hidden" name="subject" value="New message from Kimos Studio website" />
+          <input type="hidden" name="from_name" value="Kimos Studio Website" />
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Project idea
+            <textarea name="message" rows="5" placeholder="Tell us about your website goals" required></textarea>
+          </label>
+          <button type="submit">Send message</button>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>gpovaluesaregone@gmail.com</p>
+      <p>© <span id="year"></span> Kimos Studio</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

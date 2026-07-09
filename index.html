@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kimos Studio | Cairo Web Design</title>
+    <meta
+      name="description"
+      content="A warm and modern web design studio in Cairo helping founders and small businesses build standout websites."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <a class="brand" href="#">Kimos Studio</a>
+        <div class="nav-links">
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Cairo-based web design & development</p>
+          <h1>Modern websites for founders, creatives, and local brands.</h1>
+          <p class="hero-text">
+            We make it easy for first-time business owners in Egypt to launch a polished online presence with clarity, warmth, and confidence.
+          </p>
+          <div class="hero-actions">
+            <a class="cta primary" href="contact.html">Book a free intro call</a>
+            <a class="cta secondary" href="portfolio.html">View our work</a>
+          </div>
+          <ul class="hero-points">
+            <li>Fast, mobile-friendly websites</li>
+            <li>Simple guidance for beginners</li>
+            <li>Support from our Cairo team</li>
+          </ul>
+        </div>
+
+        <div class="hero-side">
+          <div class="hero-card">
+            <h3>Why clients choose us</h3>
+            <ul>
+              <li>Friendly onboarding from day one</li>
+              <li>Clear milestones and transparent communication</li>
+              <li>Portfolio-first design with business goals in mind</li>
+            </ul>
+          </div>
+          <img
+            class="hero-side-image"
+            src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80"
+            alt="Creative team reviewing website designs on a laptop"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="services" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2>Everything you need to launch with confidence</h2>
+          <p>
+            From your first idea to your first online customer, we create websites that feel welcoming and professional.
+          </p>
+        </div>
+
+        <div class="cards services-grid">
+          <article>
+            <h3>Brand-led design</h3>
+            <p>Clean visuals, clear messaging, and a warm first impression for your audience.</p>
+          </article>
+          <article>
+            <h3>Fast development</h3>
+            <p>Responsive websites that look great on phones, tablets, and desktops.</p>
+          </article>
+          <article>
+            <h3>Portfolio showcases</h3>
+            <p>We structure your content so your work, services, and story are easy to explore.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section alt-section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects shaped around real goals and real business needs</h2>
+          <p>
+            The work here reflects a practical, modern approach to building websites that help businesses present themselves clearly and confidently.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80" alt="Modern workspace with design materials" />
+            <div class="portfolio-card-content">
+              <h3>Brand-led launch pages</h3>
+              <p>Focused landing pages for new offerings, launches, and clearer first impressions.</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Bright retail storefront and online shopping concept" />
+            <div class="portfolio-card-content">
+              <h3>Small business websites</h3>
+              <p>Simple, trustworthy sites for companies that want to look professional online.</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Startup team collaborating around a table" />
+            <div class="portfolio-card-content">
+              <h3>Portfolio and service pages</h3>
+              <p>Clear, clean pages that present services, work, and contact information with ease.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">What clients value</p>
+          <h2>Reliable support, clear communication, and websites built with care</h2>
+          <p>
+            Every project is approached with the goal of making things simple, honest, and useful for the people who will use the site.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something memorable together</h2>
+          <p>Share a few details and we will reach out with a tailored next step.</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="" />
+          <input type="hidden" name="subject" value="New message from Kimos Studio website" />
+          <input type="hidden" name="from_name" value="Kimos Studio Website" />
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Project idea
+            <textarea name="message" rows="5" placeholder="Tell us about your website goals" required></textarea>
+          </label>
+          <button type="submit">Send message</button>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>gpovaluesaregone@gmail.com</p>
+      <p>© <span id="year"></span> Kimos Studio</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
